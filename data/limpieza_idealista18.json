@@ -1,0 +1,16 @@
+{
+  "filas_originales": 94815,
+  "tras_quitar_repetidos": 75804,
+  "eliminadas_por_regla": {
+    "superficie_20_600": 84,
+    "habitaciones_0_10": 38,
+    "banos_1_8": 86,
+    "precio_30k_6M": 8,
+    "precio_m2_800_15000": 0,
+    "metro_menos_5km": 411
+  },
+  "tras_limpieza": 75177,
+  "sin_barrio_descartadas": 68,
+  "precio_atipico_barrio_descartadas": 299,
+  "filas_finales": 74810
+}

@@ -1,0 +1,48 @@
+# Integración continua: en cada push y pull request
+#   1. tests (pytest)
+#   2. evaluación del asistente en modo reglas con umbral de calidad
+#   3. construcción de la imagen Docker y prueba de que arranca
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests-y-evaluacion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+      - name: Tests
+        run: python -m pytest -q
+      - name: Evaluación del asistente (umbral de calidad)
+        run: python eval/run_eval.py --extractor rules --no-mlflow --min-exact 0.80
+      - name: Guardar resultados de la evaluación
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultados-evaluacion
+          path: eval/results_*.json
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: tests-y-evaluacion
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construir imagen
+        run: docker build -t pisochat:ci .
+      - name: Arrancar y comprobar que responde
+        run: |
+          docker run -d --name app -p 8501:8501 pisochat:ci
+          for i in $(seq 1 30); do
+            curl -fs http://localhost:8501/_stcore/health && exit 0
+            sleep 2
+          done
+          docker logs app
+          exit 1

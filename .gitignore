@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.venv/
+data/*.db
+data/raw/
+eval/results_*.json
+.ipynb_checkpoints/
+mlruns/
+mlflow.db
+logs/
+models/*.joblib

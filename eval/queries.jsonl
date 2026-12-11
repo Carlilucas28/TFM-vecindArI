@@ -1,0 +1,45 @@
+{"q": "Busco un piso en Chamberí de 3 habitaciones por menos de 500.000 euros", "prev": {}, "expected": {"distritos": ["Chamberí"], "habitaciones_min": 3, "habitaciones_max": 3, "precio_max": 500000}}
+{"q": "algo en Lavapiés que no pase de 250.000", "prev": {}, "expected": {"barrios": ["Lavapiés-Embajadores"], "precio_max": 250000}}
+{"q": "quiero un ático con terraza por el barrio de Salamanca", "prev": {}, "expected": {"distritos": ["Salamanca"], "atico": true, "terraza": true}}
+{"q": "dos dormitorios, dos baños y garaje en Arganzuela", "prev": {}, "expected": {"distritos": ["Arganzuela"], "habitaciones_min": 2, "habitaciones_max": 2, "banos_min": 2, "garaje": true}}
+{"q": "pisos en Retiro de más de 120 m2", "prev": {}, "expected": {"distritos": ["Retiro"], "superficie_min": 120}}
+{"q": "en Tetuán, presupuesto de 280.000 €, con ascensor", "prev": {}, "expected": {"distritos": ["Tetuán"], "precio_max": 280000, "ascensor": true}}
+{"q": "piso exterior en Moncloa entre 300.000 y 450.000", "prev": {}, "expected": {"distritos": ["Moncloa-Aravaca"], "exterior": true, "precio_min": 300000, "precio_max": 450000}}
+{"q": "algo cerca del metro en Usera", "prev": {}, "expected": {"distritos": ["Usera"], "dist_metro_max_km": 0.5}}
+{"q": "vivienda céntrica con aire acondicionado", "prev": {}, "expected": {"dist_centro_max_km": 2.0, "aire_acondicionado": true}}
+{"q": "en la zona sur, máximo 180.000 €", "prev": {}, "expected": {"distritos": ["Usera", "Villaverde", "Carabanchel", "Latina", "Puente de Vallecas", "Villa de Vallecas"], "precio_max": 180000}}
+{"q": "urbanización con piscina y portero en Hortaleza", "prev": {}, "expected": {"distritos": ["Hortaleza"], "piscina": true, "portero": true}}
+{"q": "obra nueva en Valdebebas", "prev": {}, "expected": {"barrios": ["Valdebebas - Valdefuentes"], "estados": ["obra nueva"]}}
+{"q": "un piso para reformar en Carabanchel", "prev": {}, "expected": {"distritos": ["Carabanchel"], "estados": ["a reformar"]}}
+{"q": "que no sea un bajo, en Chueca", "prev": {}, "expected": {"barrios": ["Chueca-Justicia"], "planta_min": 1}}
+{"q": "edificio moderno en Sanchinarro con trastero", "prev": {}, "expected": {"barrios": ["Sanchinarro"], "anio_min": 2000, "trastero": true}}
+{"q": "un chollo en Ciudad Lineal", "prev": {}, "expected": {"distritos": ["Ciudad Lineal"], "precio_rel_max": 0.85}}
+{"q": "busco algo barato para la zona en Chamartín, al menos 2 habitaciones", "prev": {}, "expected": {"distritos": ["Chamartín"], "precio_rel_max": 1.0, "habitaciones_min": 2}}
+{"q": "a menos de 200 metros del metro en Malasaña", "prev": {}, "expected": {"barrios": ["Malasaña-Universidad"], "dist_metro_max_km": 0.2}}
+{"q": "piso luminoso en Huertas", "prev": {}, "expected": {"barrios": ["Huertas-Cortes"], "exterior": true}}
+{"q": "planta alta con ascensor en Prosperidad", "prev": {}, "expected": {"barrios": ["Prosperidad"], "planta_min": 3, "ascensor": true}}
+{"q": "un bajo con jardín en Mirasierra", "prev": {}, "expected": {"barrios": ["Mirasierra"], "planta_max": 0, "jardin": true}}
+{"q": "piso grande en el barrio de Goya", "prev": {}, "expected": {"barrios": ["Goya"], "superficie_min": 100}}
+{"q": "construido antes de 1950 en el centro", "prev": {}, "expected": {"distritos": ["Centro"], "anio_max": 1950}}
+{"q": "dentro de la M-30, 4 habitaciones o más", "prev": {}, "expected": {"distritos": ["Centro", "Arganzuela", "Retiro", "Salamanca", "Chamartín", "Tetuán", "Chamberí"], "habitaciones_min": 4}}
+{"q": "pisos en Vallecas hasta 150 mil euros", "prev": {}, "expected": {"distritos": ["Puente de Vallecas", "Villa de Vallecas"], "precio_max": 150000}}
+{"q": "algo en La Latina con terraza", "prev": {}, "expected": {"barrios": ["Palacio", "Lavapiés-Embajadores"], "terraza": true}}
+{"q": "en Aravaca, 1,5 millones como mucho", "prev": {}, "expected": {"barrios": ["Aravaca"], "precio_max": 1500000}}
+{"q": "sin ascensor no me interesa, en Delicias", "prev": {}, "expected": {"barrios": ["Delicias"], "ascensor": true}}
+{"q": "ordénalos por cercanía al metro", "prev": {"distritos": ["Tetuán"]}, "expected": {"distritos": ["Tetuán"], "orden": "metro_cerca"}}
+{"q": "mejor en Chamberí", "prev": {"distritos": ["Retiro"], "precio_max": 400000}, "expected": {"distritos": ["Chamberí"], "precio_max": 400000}}
+{"q": "añade también Argüelles", "prev": {"distritos": ["Chamberí"]}, "expected": {"distritos": ["Chamberí"], "barrios": ["Argüelles"]}}
+{"q": "algo más económico", "prev": {"distritos": ["Retiro"], "precio_max": 400000}, "expected": {"distritos": ["Retiro"], "precio_max": 340000}}
+{"q": "olvida lo del metro", "prev": {"distritos": ["Retiro"], "dist_metro_max_km": 0.5}, "expected": {"distritos": ["Retiro"]}}
+{"q": "que tenga también trastero", "prev": {"barrios": ["Goya"], "ascensor": true}, "expected": {"barrios": ["Goya"], "ascensor": true, "trastero": true}}
+{"q": "empecemos de cero: piso en Barajas", "prev": {"distritos": ["Retiro"], "precio_max": 400000}, "expected": {"distritos": ["Barajas"]}}
+{"q": "ahora con 3 habitaciones", "prev": {"distritos": ["Latina"]}, "expected": {"distritos": ["Latina"], "habitaciones_min": 3, "habitaciones_max": 3}}
+{"q": "busco un piso en Getafe", "prev": {}, "expected": {}}
+{"q": "quiero alquilar en Chamberí", "prev": {}, "expected": {"distritos": ["Chamberí"]}}
+{"q": "un piso tranquilo en Retiro", "prev": {}, "expected": {"distritos": ["Retiro"]}}
+{"q": "hola, ¿qué tal?", "prev": {}, "expected": {}}
+{"q": "un par de habitaciones en Usera", "prev": {}, "expected": {"distritos": ["Usera"], "habitaciones_min": 2, "habitaciones_max": 2}}
+{"q": "por debajo de trescientos mil en Latina", "prev": {}, "expected": {"distritos": ["Latina"], "precio_max": 300000}}
+{"q": "que esté a un paso del metro, en Cuatro Caminos", "prev": {}, "expected": {"barrios": ["Cuatro Caminos"], "dist_metro_max_km": 0.25}}
+{"q": "algo pequeñito y barato en Sol", "prev": {}, "expected": {"barrios": ["Sol"], "superficie_max": 60, "orden": "precio_asc"}}
+{"q": "piso de obra nueva o a estrenar con piscina en la zona norte, máximo 600k", "prev": {}, "expected": {"estados": ["obra nueva"], "piscina": true, "distritos": ["Fuencarral-El Pardo", "Chamartín", "Tetuán", "Hortaleza", "Barajas"], "precio_max": 600000}}

@@ -1,0 +1,39 @@
+[theme]
+base = "light"
+primaryColor = "#E2583E"
+backgroundColor = "#F7F3EE"
+secondaryBackgroundColor = "#EFE8DE"
+textColor = "#1B2440"
+linkColor = "#E2583E"
+borderColor = "#E6DED3"
+showWidgetBorder = true
+baseRadius = "12px"
+buttonRadius = "999px"
+# Fuentes incluidas en static/fonts (licencia OFL): funcionan sin conexión a internet
+font = "Plus Jakarta Sans, sans-serif"
+headingFont = "Fraunces, serif"
+
+[[theme.fontFaces]]
+family = "Plus Jakarta Sans"
+url = "app/static/fonts/plus-jakarta-sans-latin-wght-normal.woff2"
+weight = "200 800"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Fraunces"
+url = "app/static/fonts/fraunces-latin-wght-normal.woff2"
+weight = "100 900"
+style = "normal"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F3EE"
+
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

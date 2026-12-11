@@ -1,0 +1,10 @@
+[project]
+name = "pisochat"
+version = "0.1.0"
+description = "Buscador conversacional de pisos de la Comunidad de Madrid"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2", "pandas", "streamlit", "anthropic"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

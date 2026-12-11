@@ -1,0 +1,20 @@
+{"q": "¿Cuánto debería valer un piso de 90 m² en Arganzuela?", "accion": "estimar_precio"}
+{"q": "Me piden 450.000 € por un tercero de 85 m2 en Chamberí, ¿es razonable?", "accion": "estimar_precio"}
+{"q": "¿El piso 4 está bien de precio?", "accion": "estimar_precio"}
+{"q": "¿y el quinto?", "accion": "estimar_precio"}
+{"q": "valórame un ático de 120 metros en el barrio de Salamanca", "accion": "estimar_precio"}
+{"q": "¿Qué precio tendría un estudio de 35 m2 en Lavapiés?", "accion": "estimar_precio"}
+{"q": "¿Cuál es el precio medio del metro cuadrado en Usera?", "accion": "estadisticas_zona"}
+{"q": "¿Cómo está el mercado en Hortaleza?", "accion": "estadisticas_zona"}
+{"q": "¿Es Retiro una zona cara?", "accion": "estadisticas_zona"}
+{"q": "dame un resumen de precios de la zona norte", "accion": "estadisticas_zona"}
+{"q": "¿Cuánto se paga el metro en Malasaña?", "accion": "estadisticas_zona"}
+{"q": "¿Qué barrio de Latina es más barato?", "accion": "estadisticas_zona"}
+{"q": "Busco piso en Tetuán con 2 habitaciones", "accion": "buscar"}
+{"q": "enséñame áticos con terraza en Chamberí", "accion": "buscar"}
+{"q": "algo más barato", "accion": "buscar"}
+{"q": "que tenga ascensor", "accion": "buscar"}
+{"q": "chollos en Carabanchel", "accion": "buscar"}
+{"q": "pisos de menos de 200.000 € cerca del metro", "accion": "buscar"}
+{"q": "quita el filtro de precio", "accion": "buscar"}
+{"q": "mejor en Arganzuela", "accion": "buscar"}
